@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+
+# Python distributions
+build/
+dist/
+
+# Secrets
+.env

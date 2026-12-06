@@ -1,0 +1,15 @@
+# Code owners for the Mergington High School extracurricular activities website
+
+# Default owner for everything
+* @Fubaiiiii
+
+# Python files
+*.py @Fubaiiiii
+
+# Markdown files
+*.md @Fubaiiiii
+
+# Configuration files
+*.json @Fubaiiiii
+*.yaml @Fubaiiiii
+*.yml @Fubaiiiii
